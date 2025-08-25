@@ -1,5 +1,7 @@
 # 🌦️ Weather Insights Dashboard - Power BI
 
+![Weather Dashboard Preview](docs/dashboard-preview.jpg)
+
 A **Power BI dashboard** that visualizes both **real-time weather data (via API)** and **historical weather trends (via dataset)**.  
 It integrates **WeatherAPI.com** for live monitoring and uses **Excel/CSV data** for long-term insights.  
 
