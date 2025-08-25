@@ -68,6 +68,8 @@ Separate measures and transformations for easy reuse.
 
 ## 📈 Dashboard Preview
 
+![Weather Dashboard Preview](docs/dashboard-preview.jpg)
+
 | Visual | Description |
 |--------|-------------|
 | 🌡️ Current Conditions | Temp, humidity, wind, condition |
@@ -145,4 +147,4 @@ Let me know if you'd like:
 - Help uploading to GitHub
 
 You're all set to publish a **professional, open-source Power BI project**! 🚀
-<img src="docs/dashboard-preview.jpg" width="800">
+<img src="docs/dashboard-preview.jpg" width="800">dashboard-preview.jpg
