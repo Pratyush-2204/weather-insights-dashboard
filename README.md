@@ -131,22 +131,3 @@ SWITCH(
 
 
 ---
-
-### ✅ Final Notes
-
-#### To use this `README.md`:
-1. Save the entire content above into a file named `README.md`.
-2. Place it in your project root folder.
-3. Add these supporting files:
-   - `docs/dashboard-preview.png` – screenshot of your dashboard
-   - `docs/data-model.png` – from Power BI Model view
-   - Fill `/dax-measures/`, `/power-query-scripts/`, etc.
-4. Commit and push to GitHub.
-
-Let me know if you'd like:
-- A `SETUP_GUIDE.md`
-- A `.gitignore` file
-- Help uploading to GitHub
-
-You're all set to publish a **professional, open-source Power BI project**! 🚀
-<img src="docs/dashboard-preview.jpg" width="800">dashboard-preview.jpg
