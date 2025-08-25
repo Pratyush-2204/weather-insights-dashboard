@@ -145,4 +145,4 @@ Let me know if you'd like:
 - Help uploading to GitHub
 
 You're all set to publish a **professional, open-source Power BI project**! 🚀
-![Power BI Dashboard Preview](/dashboard-preview.jpg)
+<img src="docs/dashboard-preview.jpg" width="800">
